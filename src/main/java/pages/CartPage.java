@@ -9,7 +9,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 import utils.ActionHelpers;
-
+//cart page
 public class CartPage {
 	
 	ActionHelpers actionHP;

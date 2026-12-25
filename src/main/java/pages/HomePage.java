@@ -8,7 +8,7 @@ import org.openqa.selenium.support.FindBy;
 import org.openqa.selenium.support.PageFactory;
 
 import utils.ActionHelpers;
-
+//home page
 public class HomePage {
 	
 	ActionHelpers actionHP;
